@@ -30,7 +30,7 @@ const CONF = {
   // ── API URL ────────────────────────────────────────────────
   // Local dev:  "http://localhost:5000"
   // After deploy: "https://your-server.railway.app"
-  apiUrl:       "http://localhost:5000",
+  apiUrl:       process.env.REACT_APP_API_URL || "",
 };
 
 export default CONF;
