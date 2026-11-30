@@ -1,0 +1,69 @@
+.footer { background: var(--black); color: #ccc; }
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1.5fr;
+  gap: 40px;
+  padding: 56px 24px 48px;
+  max-width: 1200px; margin: 0 auto;
+}
+
+.footer-logo {
+  display: block;
+  font-family: var(--font-head);
+  font-size: 20px; font-weight: 900;
+  color: var(--gold); margin-bottom: 10px;
+}
+.footer-tagline { font-size: 14px; color: #888; line-height: 1.6; margin-bottom: 20px; }
+
+.footer-social { display: flex; flex-wrap: wrap; gap: 8px; }
+.footer-social-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 7px 14px;
+  background: rgba(255,255,255,.07);
+  border-radius: var(--radius-sm);
+  font-size: 13px; font-weight: 600;
+  color: #ccc;
+  transition: background var(--fast), color var(--fast);
+}
+.footer-social-btn:hover { background: rgba(255,255,255,.14); color: #fff; }
+.footer-wa { background: rgba(37,211,102,.12); color: #25d366; }
+.footer-wa:hover { background: rgba(37,211,102,.2); }
+
+.footer-col h3, .footer-contact h3 {
+  font-family: var(--font-head);
+  font-size: 13px; font-weight: 800;
+  color: #fff; text-transform: uppercase;
+  letter-spacing: 1px; margin-bottom: 14px;
+}
+.footer-col a, .footer-col span {
+  display: block; font-size: 14px; color: #888;
+  margin-bottom: 8px; transition: color var(--fast);
+}
+.footer-col a:hover { color: #fff; }
+
+.footer-contact-item {
+  display: flex; align-items: flex-start; gap: 8px;
+  font-size: 13px; color: #888; margin-bottom: 10px;
+  line-height: 1.5;
+}
+.footer-contact-item:hover { color: #fff; }
+.footer-contact-item svg { flex-shrink: 0; margin-top: 2px; }
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,.07);
+  padding: 18px 24px;
+  display: flex; justify-content: space-between;
+  font-size: 12px; color: #555;
+  flex-wrap: wrap; gap: 6px;
+  max-width: 1200px; margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+  .footer-top { grid-template-columns: 1fr 1fr 1fr; }
+  .footer-brand { grid-column: 1 / -1; }
+}
+@media (max-width: 600px) {
+  .footer-top { grid-template-columns: 1fr 1fr; gap: 28px; }
+  .footer-contact { grid-column: 1 / -1; }
+}

@@ -1,0 +1,125 @@
+/* ── Hero ── */
+.hero {
+  background: var(--black);
+  color: #fff;
+  padding: 80px 24px 60px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: "";
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 60% 40%, rgba(201,163,61,.18) 0%, transparent 70%);
+  pointer-events: none;
+}
+.hero-content { position: relative; max-width: 680px; margin: 0 auto; }
+.hero-label {
+  display: inline-block;
+  font-size: 12px; font-weight: 700; letter-spacing: 1.5px;
+  text-transform: uppercase; color: var(--gold);
+  border: 1px solid rgba(201,163,61,.35);
+  padding: 5px 14px; border-radius: 999px; margin-bottom: 20px;
+}
+.hero-title {
+  font-family: var(--font-head);
+  font-size: clamp(2.2rem, 6vw, 3.8rem);
+  font-weight: 900; line-height: 1.1;
+  margin-bottom: 16px;
+}
+.hero-highlight { color: var(--gold); }
+.hero-sub { font-size: 1.1rem; color: #aaa; margin-bottom: 36px; line-height: 1.6; }
+.hero-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+.hero-badges {
+  position: relative;
+  display: flex; justify-content: center; gap: 20px;
+  flex-wrap: wrap; margin-top: 50px;
+  padding-top: 36px;
+  border-top: 1px solid rgba(255,255,255,.1);
+}
+.hero-badge {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 13px; color: #aaa;
+}
+.hero-badge svg { color: var(--gold); flex-shrink: 0; }
+
+/* ── Category Cards ── */
+.home-categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+}
+.home-cat-card {
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  padding: 24px 16px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  transition: box-shadow var(--normal), transform var(--normal), border-color var(--normal);
+}
+.home-cat-card:hover {
+  box-shadow: 0 6px 24px rgba(0,0,0,.08);
+  border-color: var(--gold);
+  transform: translateY(-2px);
+}
+.home-cat-icon { font-size: 2rem; }
+.home-cat-card strong { font-family: var(--font-head); font-size: 15px; font-weight: 800; color: var(--black); }
+.home-cat-card span  { font-size: 12px; color: var(--muted); }
+
+/* ── Brands ── */
+.home-brands-section { background: var(--off-white); padding: 48px 0; }
+.home-brands { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.home-brand-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 24px 28px;
+  background: var(--white);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-lg);
+  transition: border-color var(--normal), box-shadow var(--normal);
+}
+.home-brand-card:hover { border-color: var(--gold); box-shadow: 0 4px 20px rgba(0,0,0,.07); }
+.home-brand-icon { font-size: 2.4rem; }
+.home-brand-card div { flex: 1; }
+.home-brand-card strong { display: block; font-family: var(--font-head); font-size: 20px; font-weight: 900; color: var(--black); }
+.home-brand-card span  { font-size: 13px; color: var(--muted); }
+.home-brand-arrow { font-size: 20px; color: var(--muted); transition: transform var(--fast), color var(--fast); }
+.home-brand-card:hover .home-brand-arrow { transform: translateX(4px); color: var(--gold-dark); }
+
+/* ── Products Grid ── */
+.home-products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* ── WhatsApp CTA ── */
+.home-cta { background: var(--gold); padding: 60px 24px; }
+.home-cta-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 24px; flex-wrap: wrap;
+}
+.home-cta-title {
+  font-family: var(--font-head); font-size: 1.7rem; font-weight: 900;
+  color: var(--black); margin-bottom: 6px;
+}
+.home-cta-sub { color: rgba(0,0,0,.65); font-size: 1rem; }
+.home-cta .btn-primary {
+  background: var(--black); color: #fff;
+  border-color: var(--black); flex-shrink: 0;
+}
+.home-cta .btn-primary:hover { background: #222; }
+
+@media (max-width: 768px) {
+  .hero { padding: 60px 20px 40px; }
+  .home-brands { grid-template-columns: 1fr; }
+  .home-brand-card { padding: 18px 20px; }
+  .home-cta-inner { flex-direction: column; text-align: center; }
+  .home-products-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .home-products-grid { grid-template-columns: 1fr; }
+  .home-categories { grid-template-columns: repeat(2, 1fr); }
+}

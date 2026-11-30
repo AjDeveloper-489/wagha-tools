@@ -1,0 +1,11 @@
+.cat-page {}
+.cat-hero {
+  background: var(--off-white);
+  border-bottom: 1px solid var(--border);
+  padding: 48px 0 40px;
+}
+.cat-hero-icon { font-size: 2.5rem; display: block; margin-bottom: 12px; }
+.cat-hero-title { font-family: var(--font-head); font-size: 2rem; font-weight: 900; color: var(--black); margin-bottom: 8px; }
+.cat-hero-desc { color: var(--muted); font-size: 1rem; }
+.cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+@media (max-width: 480px) { .cat-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
